@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>NITRO COMBAT</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas>
+<div id="menu" class="scr on"><h1 class="logo">NITRO<span>COMBAT</span></h1>
+<button data-a="quick">PLAY ONLINE: QUICK MATCH</button>
+<button data-a="create">CREATE ROOM</button>
+<div class="row"><input id="code" maxlength="6" placeholder="ROOM CODE" autocapitalize="characters"><button data-a="join">JOIN ROOM</button></div>
+<button data-a="practice">PRACTICE MODE</button>
+<div class="row"><button data-a="settings">SETTINGS</button><button data-a="how">HOW TO PLAY</button></div>
+<p id="msg"></p></div>
+<div id="lobby" class="scr"><h2>LOBBY</h2><div class="code" id="rc">------</div><button data-a="copy">COPY ROOM CODE</button>
+<div id="pls"></div><button data-a="ready">READY</button><button data-a="leave" class="ghost">LEAVE</button></div>
+<div id="settings" class="scr"><h2>SETTINGS</h2>
+<input id="name" maxlength="12" placeholder="Your name">
+<select id="env"><option value="0">Neon City</option><option value="1">Desert Combat</option><option value="2">Cyber Arena</option></select>
+<small>Track applies to rooms you create and to practice. Quick match picks one at random.</small>
+<button data-a="mute" id="mute">SOUND: ON</button><button data-a="back">BACK</button></div>
+<div id="how" class="scr"><h2>HOW TO PLAY</h2><p class="txt">Reach the finish line first, or destroy your rival.<br><b>Desktop:</b> W/A/S/D or arrows to drive, Space or Enter to attack, Shift for nitro.<br><b>Mobile:</b> on-screen buttons.<br>Drive over glowing orbs to pick up a weapon: <b>R</b> rocket, <b>S</b> shock, <b>O</b> oil trap, <b>E</b> EMP, <b>M</b> mine. <b>G</b> is the machine gun. Yellow zones give a speed boost. Red barrels explode.</p><button data-a="back">BACK</button></div>
+<div id="over" class="scr"><h2 id="win"></h2><pre id="stats"></pre><button data-a="ready">REMATCH</button><button data-a="leave" class="ghost">MENU</button></div>
+<div id="count"></div>
+<div id="touch"><div class="g l"><button data-k="left">◀</button><button data-k="right">▶</button></div>
+<div class="g r"><button data-k="nitro">N</button><button data-k="atk">FIRE</button><button data-k="down">▼</button><button data-k="up">▲</button></div></div>
+<script src="config.js"></script><script src="game.js"></script></body></html>
